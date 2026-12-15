@@ -23,6 +23,7 @@ Há mais de 6 anos trabalho com sensoriamento remoto e análise espacial. Hoje e
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [**BiomaRisk Web**](https://github.com/DeaTuribio/biomarisk-web) | Risco preditivo de desmatamento na Mata Atlântica com machine learning (PRODES + IBGE + OSM), v1.0 em evolução | Python · scikit-learn · XGBoost · React · Docker · GitHub Actions |
 | [**Mata Atlântica paulista**](https://github.com/DeaTuribio/desmatamento-sp-serie-historica) | Mapa web do desmatamento em SP (2000–2025) com dados do INPE · [ver online](https://deaturibio.github.io/desmatamento-sp-serie-historica/) | Leaflet · WMS · Docker |
 | [**EcoPulse**](https://github.com/DeaTuribio/ecopulse-app) | Plataforma de GreenOps que estima a pegada de carbono de software (ABP 2DSM, equipe DEVassos) · [ver online](https://ecopulse-app-smoky.vercel.app) | React · TypeScript · Node · PostgreSQL |
 | [**ScrumFlow**](https://github.com/DeaTuribio/scrum-flow-abp) | Portal de certificação em metodologias ágeis (ABP 1DSM, equipe DEVassos) | Node · Express · PostgreSQL · JWT |
